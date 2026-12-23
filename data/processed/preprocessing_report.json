@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "split": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "opsi": {
+    "drop_duplicates": true,
+    "drop_conflicts": true,
+    "min_words": 2,
+    "remove_emoji": true,
+    "keep_punct_cues": true
+  },
+  "pembersihan_data": {
+    "jumlah_awal": 5400,
+    "teks_kosong_atau_terlalu_pendek": 63,
+    "baris_label_konflik": 54,
+    "baris_duplikat": 67,
+    "jumlah_akhir": 5216,
+    "total_dibuang": 184
+  },
+  "ukuran_split": {
+    "train": 4172,
+    "val": 522,
+    "test": 522
+  },
+  "class_weights_train": {
+    "Anger": 1.5893,
+    "Fear": 1.1736,
+    "Happy": 0.6007,
+    "Love": 1.3524,
+    "Sadness": 0.8972
+  }
+}

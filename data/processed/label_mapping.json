@@ -1,0 +1,16 @@
+{
+  "label2id": {
+    "Anger": 0,
+    "Fear": 1,
+    "Happy": 2,
+    "Love": 3,
+    "Sadness": 4
+  },
+  "id2label": {
+    "0": "Anger",
+    "1": "Fear",
+    "2": "Happy",
+    "3": "Love",
+    "4": "Sadness"
+  }
+}
